@@ -18,7 +18,7 @@ services:
     restart: 'no'
     entrypoint: [ "bash", "-c", " sleep 5 && pg_restore --dbname=postgresql://postgres:MDigital21@database:5432/sequel-mart /database_backups/db_dump_2026"]
   app:
-    image: 'node:8' # see https://github.com/nodejs/docker-node/blob/main/README.md#how-to-use-this-image
+    image: 'node:lts'
     user: 'node'
     depends_on:
       - database
