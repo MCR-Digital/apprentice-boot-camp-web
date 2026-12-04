@@ -1,6 +1,6 @@
 ## Update the component
 
-- In `frontend-dashboard/src/App.js`, add a `backend` variable using the port you are using.
+- In `frontend-dashboard/src/App.jsx`, add a `backend` variable using the port you are using.
 
 ```javascript
 const backend = "http://localhost:5001";
@@ -33,7 +33,7 @@ and, after `app` is defined:
 
 ```javascript
 app.use(cors({
-  origin: 'http://localhost:3000'
+  origin: 'http://localhost:8000'
 }));
 ```
 
@@ -50,7 +50,7 @@ const PORT = process.env.PORT || 5000;
 const app = express();
 
 app.use(cors({
-  origin: 'http://localhost:3000'
+  origin: 'http://localhost:8000'
 }));
 ```
 ## Test again
