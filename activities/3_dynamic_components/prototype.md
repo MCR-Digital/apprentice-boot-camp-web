@@ -1,7 +1,7 @@
-- In `frontend-dashboard/src/App.js`, update line 1 which imports the react library
+- In `frontend-dashboard/src/App.jsx`, add the following as line 1 which imports the react library
 
 ```javascript
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 ```
 
 - Add a new component in the same file
@@ -28,7 +28,7 @@ function SummaryData() {
 
     // Clean up the timeout to prevent memory leaks
     return () => clearTimeout(timeoutId);
-  }, []); // The empty array makes sure the effect runs only once after the initial rendering
+  }, []); // The empty array makes sure the effect runs only once when the component loads
 
   return (
     <div className="cards">
