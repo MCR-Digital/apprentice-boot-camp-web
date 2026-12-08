@@ -23,7 +23,8 @@ const backend = "http://localhost:5001";
 
 ## Allow the frontend-dashboard to access the backend endpoints
 
-- Add the following lines to your `backend\app.js` - note that this is the **backend** folder. 
+- Make sure you have followed the instruction from the slides to install CORS first
+- Then add the following lines to your `backend\app.js` - note that this is the **backend** folder. 
 
 ```javascript
 const cors = require('cors');
