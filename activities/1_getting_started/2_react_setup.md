@@ -1,4 +1,4 @@
-- zuse `vite` to create a new  `frontend-dashboard` app:
+- Use `vite` to create a new  `frontend-dashboard` app:
 
 Open the terminal and make sure you are at the top level of the repo, then run the following command:
 
