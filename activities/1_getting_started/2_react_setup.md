@@ -14,7 +14,7 @@ Choose the following options when prompted
 - Add Vite DevTools: Yes
 - Install with npm and start now: Yes
 
-This starts the site running (probably on http://localhost:5173) 
+This starts the site running (probably on http://localhost:5173) but it will tell you in the terminal
 
 In the frontend-dashboard folder find the `vite-config.js` file and add the server section as highlighted below:
 ```javascript
