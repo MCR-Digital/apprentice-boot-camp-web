@@ -1,4 +1,4 @@
-- Add a new Store component to `App.js`
+- Add a new Store component to `App.jsx`
 
 ```jsx
 function Store({ name }) {
@@ -13,9 +13,9 @@ return (
 ```jsx
 function App()  {
       return <div className="container">
-             <Header />
-             <Store name="Northern Store" />
-             <Footer />
+                  <Header />
+                  <Store name="Northern Store" />
+                  <Footer />
              </div>
 }
 ```

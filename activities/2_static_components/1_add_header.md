@@ -1,4 +1,4 @@
-- Replace the content of `frontend-dashboard/src/App.js`
+- Replace the content of `frontend-dashboard/src/App.jsx`
 
 ```jsx
 import React from 'react';
@@ -34,26 +34,25 @@ function Header() {
 export default App;
 ```
 
-- Reload `localhost:3000`
+- Reload `localhost:8000` if it doesn't auto reload for you
 
 The images and css file are missing.
 
 - Copy the `styles.css` from `frontend/src` to `frontend-dashboard/src`
 
-- Update `index.js` to use `./styles.css`
+- Update `main.jsx` to use `./styles.css`
 
 ```jsx
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './styles.css';
-import App from './App';
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './styles.css'
+import App from './App.jsx'
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
     <App />
-  </React.StrictMode>
-);
+  </StrictMode>,
+)
 ```
 
-- Reload `localhost:3000
+- Reload `localhost:8000` if necessary

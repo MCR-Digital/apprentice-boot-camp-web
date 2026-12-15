@@ -1,4 +1,4 @@
-- In `frontend-dashboard/src/App.js` add a new `OffersForm` component
+- In `frontend-dashboard/src/App.jsx` add a new `OffersForm` component
 
 ```jsx
 function OffersForm() {
